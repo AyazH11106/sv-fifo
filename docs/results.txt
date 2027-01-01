@@ -55,108 +55,108 @@ seed  50  pass
 
 $ python3 regress.py --bug all
 --- planted bug: overflow
-seed   1  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed   1  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=1 +trace
-seed   2  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed   2  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=2 +trace
-seed   3  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed   3  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=3 +trace
-seed   4  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed   4  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=4 +trace
-seed   5  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed   5  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=5 +trace
-seed   6  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed   6  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=6 +trace
-seed   7  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed   7  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=7 +trace
-seed   8  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed   8  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=8 +trace
-seed   9  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed   9  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=9 +trace
-seed  10  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  10  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=10 +trace
-seed  11  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  11  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=11 +trace
-seed  12  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  12  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=12 +trace
-seed  13  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  13  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=13 +trace
-seed  14  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  14  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=14 +trace
-seed  15  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  15  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=15 +trace
-seed  16  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  16  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=16 +trace
-seed  17  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  17  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=17 +trace
-seed  18  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  18  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=18 +trace
-seed  19  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  19  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=19 +trace
-seed  20  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  20  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=20 +trace
-seed  21  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  21  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=21 +trace
-seed  22  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  22  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=22 +trace
-seed  23  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  23  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=23 +trace
-seed  24  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  24  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=24 +trace
-seed  25  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  25  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=25 +trace
-seed  26  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  26  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=26 +trace
-seed  27  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  27  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=27 +trace
-seed  28  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  28  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=28 +trace
-seed  29  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  29  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=29 +trace
-seed  30  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  30  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=30 +trace
-seed  31  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  31  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=31 +trace
-seed  32  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  32  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=32 +trace
-seed  33  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  33  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=33 +trace
-seed  34  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  34  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=34 +trace
-seed  35  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  35  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=35 +trace
-seed  36  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  36  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=36 +trace
-seed  37  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  37  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=37 +trace
-seed  38  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  38  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=38 +trace
-seed  39  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  39  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=39 +trace
-seed  40  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  40  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=40 +trace
-seed  41  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  41  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=41 +trace
-seed  42  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  42  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=42 +trace
-seed  43  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  43  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=43 +trace
-seed  44  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  44  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=44 +trace
-seed  45  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  45  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=45 +trace
-seed  46  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  46  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=46 +trace
-seed  47  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  47  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=47 +trace
-seed  48  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  48  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=48 +trace
-seed  49  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  49  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=49 +trace
-seed  50  FAIL  ASSERT_COUNT: count is 9, the limit is 8
+seed  50  FAIL  FLAG_READY: in_ready is 1 with 8 words stored
           replay: C:/msys64/tmp/sv-fifo-build/overflow/obj/Vtb +seed=50 +trace
 0 of 50 seeds passed
-caught by: {'ASSERT_COUNT': 50}
+caught by: {'FLAG_READY': 50}
 
 --- planted bug: lostdata
 seed   1  FAIL  ASSERT_STABLE: output changed while the reader was not ready
@@ -263,106 +263,314 @@ seed  50  FAIL  ASSERT_STABLE: output changed while the reader was not ready
 caught by: {'ASSERT_STABLE': 50}
 
 --- planted bug: wrongcount
-seed   1  FAIL  SCOREBOARD: expected 0, got b6
+seed   1  FAIL  FLAG_READY: in_ready is 0 with 6 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=1 +trace
-seed   2  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed   2  FAIL  FLAG_READY: in_ready is 0 with 3 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=2 +trace
-seed   3  FAIL  SCOREBOARD: expected 0, got 1f
+seed   3  FAIL  FLAG_READY: in_ready is 0 with 6 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=3 +trace
-seed   4  FAIL  SCOREBOARD: expected 0, got 66
+seed   4  FAIL  FLAG_READY: in_ready is 0 with 6 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=4 +trace
-seed   5  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed   5  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=5 +trace
-seed   6  FAIL  SCOREBOARD: expected 0, got dd
+seed   6  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=6 +trace
-seed   7  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed   7  FAIL  FLAG_READY: in_ready is 0 with 4 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=7 +trace
-seed   8  FAIL  SCOREBOARD: expected 0, got 4
+seed   8  FAIL  FLAG_READY: in_ready is 0 with 4 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=8 +trace
-seed   9  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed   9  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=9 +trace
-seed  10  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  10  FAIL  FLAG_READY: in_ready is 0 with 4 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=10 +trace
-seed  11  FAIL  SCOREBOARD: expected 0, got e0
+seed  11  FAIL  FLAG_READY: in_ready is 0 with 5 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=11 +trace
-seed  12  FAIL  SCOREBOARD: expected 0, got cc
+seed  12  FAIL  FLAG_READY: in_ready is 0 with 4 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=12 +trace
-seed  13  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  13  FAIL  FLAG_READY: in_ready is 0 with 5 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=13 +trace
-seed  14  FAIL  SCOREBOARD: expected 0, got 94
+seed  14  FAIL  FLAG_READY: in_ready is 0 with 4 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=14 +trace
-seed  15  FAIL  SCOREBOARD: expected 0, got b
+seed  15  FAIL  FLAG_READY: in_ready is 0 with 4 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=15 +trace
-seed  16  FAIL  SCOREBOARD: expected 0, got a6
+seed  16  FAIL  FLAG_READY: in_ready is 0 with 5 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=16 +trace
-seed  17  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  17  FAIL  FLAG_READY: in_ready is 0 with 3 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=17 +trace
-seed  18  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  18  FAIL  FLAG_READY: in_ready is 0 with 2 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=18 +trace
-seed  19  FAIL  SCOREBOARD: expected 0, got 6
+seed  19  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=19 +trace
-seed  20  FAIL  SCOREBOARD: expected 0, got 6d
+seed  20  FAIL  FLAG_READY: in_ready is 0 with 4 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=20 +trace
-seed  21  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  21  FAIL  FLAG_READY: in_ready is 0 with 5 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=21 +trace
-seed  22  FAIL  SCOREBOARD: expected 0, got d3
+seed  22  FAIL  FLAG_READY: in_ready is 0 with 5 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=22 +trace
-seed  23  FAIL  SCOREBOARD: expected 0, got b2
+seed  23  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=23 +trace
-seed  24  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  24  FAIL  FLAG_READY: in_ready is 0 with 5 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=24 +trace
-seed  25  FAIL  SCOREBOARD: expected 0, got c1
+seed  25  FAIL  FLAG_READY: in_ready is 0 with 4 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=25 +trace
-seed  26  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  26  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=26 +trace
-seed  27  FAIL  SCOREBOARD: expected 0, got 94
+seed  27  FAIL  FLAG_READY: in_ready is 0 with 6 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=27 +trace
-seed  28  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  28  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=28 +trace
-seed  29  FAIL  SCOREBOARD: expected 0, got f4
+seed  29  FAIL  FLAG_READY: in_ready is 0 with 5 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=29 +trace
-seed  30  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  30  FAIL  FLAG_READY: in_ready is 0 with 5 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=30 +trace
-seed  31  FAIL  SCOREBOARD: expected 0, got 99
+seed  31  FAIL  FLAG_READY: in_ready is 0 with 6 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=31 +trace
-seed  32  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  32  FAIL  FLAG_READY: in_ready is 0 with 6 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=32 +trace
-seed  33  FAIL  SCOREBOARD: expected 0, got b2
+seed  33  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=33 +trace
-seed  34  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  34  FAIL  FLAG_READY: in_ready is 0 with 6 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=34 +trace
-seed  35  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  35  FAIL  FLAG_READY: in_ready is 0 with 6 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=35 +trace
-seed  36  FAIL  SCOREBOARD: expected 0, got b0
+seed  36  FAIL  FLAG_READY: in_ready is 0 with 3 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=36 +trace
-seed  37  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  37  FAIL  FLAG_READY: in_ready is 0 with 6 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=37 +trace
-seed  38  FAIL  SCOREBOARD: expected 0, got a3
+seed  38  FAIL  FLAG_READY: in_ready is 0 with 5 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=38 +trace
-seed  39  FAIL  SCOREBOARD: expected 0, got a1
+seed  39  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=39 +trace
-seed  40  FAIL  SCOREBOARD: expected 0, got f4
+seed  40  FAIL  FLAG_READY: in_ready is 0 with 3 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=40 +trace
-seed  41  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  41  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=41 +trace
-seed  42  FAIL  SCOREBOARD: expected 0, got 3
+seed  42  FAIL  FLAG_READY: in_ready is 0 with 5 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=42 +trace
-seed  43  FAIL  SCOREBOARD: expected 0, got 8a
+seed  43  FAIL  FLAG_READY: in_ready is 0 with 5 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=43 +trace
-seed  44  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  44  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=44 +trace
-seed  45  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  45  FAIL  FLAG_READY: in_ready is 0 with 2 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=45 +trace
-seed  46  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  46  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=46 +trace
-seed  47  FAIL  SCOREBOARD: expected 0, got d3
+seed  47  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=47 +trace
-seed  48  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  48  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=48 +trace
-seed  49  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  49  FAIL  FLAG_READY: in_ready is 0 with 5 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=49 +trace
-seed  50  FAIL  ASSERT_STABLE: output changed while the reader was not ready
+seed  50  FAIL  FLAG_READY: in_ready is 0 with 4 words stored
           replay: C:/msys64/tmp/sv-fifo-build/wrongcount/obj/Vtb +seed=50 +trace
 0 of 50 seeds passed
-caught by: {'SCOREBOARD': 26, 'ASSERT_STABLE': 24}
+caught by: {'FLAG_READY': 42, 'FLAG_VALID': 8}
+
+--- planted bug: earlyfull
+seed   1  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=1 +trace
+seed   2  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=2 +trace
+seed   3  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=3 +trace
+seed   4  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=4 +trace
+seed   5  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=5 +trace
+seed   6  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=6 +trace
+seed   7  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=7 +trace
+seed   8  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=8 +trace
+seed   9  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=9 +trace
+seed  10  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=10 +trace
+seed  11  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=11 +trace
+seed  12  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=12 +trace
+seed  13  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=13 +trace
+seed  14  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=14 +trace
+seed  15  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=15 +trace
+seed  16  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=16 +trace
+seed  17  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=17 +trace
+seed  18  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=18 +trace
+seed  19  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=19 +trace
+seed  20  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=20 +trace
+seed  21  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=21 +trace
+seed  22  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=22 +trace
+seed  23  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=23 +trace
+seed  24  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=24 +trace
+seed  25  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=25 +trace
+seed  26  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=26 +trace
+seed  27  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=27 +trace
+seed  28  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=28 +trace
+seed  29  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=29 +trace
+seed  30  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=30 +trace
+seed  31  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=31 +trace
+seed  32  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=32 +trace
+seed  33  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=33 +trace
+seed  34  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=34 +trace
+seed  35  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=35 +trace
+seed  36  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=36 +trace
+seed  37  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=37 +trace
+seed  38  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=38 +trace
+seed  39  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=39 +trace
+seed  40  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=40 +trace
+seed  41  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=41 +trace
+seed  42  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=42 +trace
+seed  43  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=43 +trace
+seed  44  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=44 +trace
+seed  45  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=45 +trace
+seed  46  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=46 +trace
+seed  47  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=47 +trace
+seed  48  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=48 +trace
+seed  49  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=49 +trace
+seed  50  FAIL  FLAG_READY: in_ready is 0 with 7 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/earlyfull/obj/Vtb +seed=50 +trace
+0 of 50 seeds passed
+caught by: {'FLAG_READY': 50}
+
+--- planted bug: noreset
+seed   1  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=1 +trace
+seed   2  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=2 +trace
+seed   3  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=3 +trace
+seed   4  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=4 +trace
+seed   5  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=5 +trace
+seed   6  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=6 +trace
+seed   7  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=7 +trace
+seed   8  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=8 +trace
+seed   9  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=9 +trace
+seed  10  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=10 +trace
+seed  11  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=11 +trace
+seed  12  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=12 +trace
+seed  13  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=13 +trace
+seed  14  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=14 +trace
+seed  15  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=15 +trace
+seed  16  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=16 +trace
+seed  17  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=17 +trace
+seed  18  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=18 +trace
+seed  19  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=19 +trace
+seed  20  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=20 +trace
+seed  21  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=21 +trace
+seed  22  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=22 +trace
+seed  23  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=23 +trace
+seed  24  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=24 +trace
+seed  25  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=25 +trace
+seed  26  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=26 +trace
+seed  27  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=27 +trace
+seed  28  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=28 +trace
+seed  29  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=29 +trace
+seed  30  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=30 +trace
+seed  31  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=31 +trace
+seed  32  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=32 +trace
+seed  33  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=33 +trace
+seed  34  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=34 +trace
+seed  35  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=35 +trace
+seed  36  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=36 +trace
+seed  37  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=37 +trace
+seed  38  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=38 +trace
+seed  39  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=39 +trace
+seed  40  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=40 +trace
+seed  41  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=41 +trace
+seed  42  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=42 +trace
+seed  43  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=43 +trace
+seed  44  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=44 +trace
+seed  45  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=45 +trace
+seed  46  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=46 +trace
+seed  47  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=47 +trace
+seed  48  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=48 +trace
+seed  49  FAIL  FLAG_VALID: out_valid is 1 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=49 +trace
+seed  50  FAIL  FLAG_READY: in_ready is 0 with 0 words stored
+          replay: C:/msys64/tmp/sv-fifo-build/noreset/obj/Vtb +seed=50 +trace
+0 of 50 seeds passed
+caught by: {'FLAG_READY': 30, 'FLAG_VALID': 20}
 

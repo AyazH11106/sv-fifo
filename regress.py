@@ -28,6 +28,12 @@ BUGS = {
     # a read and a write in the same cycle is counted as only a write
     "wrongcount": ("2'b10:   count <= count + 1'b1;",
                    "2'b10, 2'b11: count <= count + 1'b1;"),
+    # the FIFO says it is full with one slot still free
+    "earlyfull": ("assign in_ready  = (count != (PTR_W+1)'(DEPTH));",
+                  "assign in_ready  = (count != (PTR_W+1)'(DEPTH-1));"),
+    # reset does nothing
+    "noreset": ("if (rst) begin",
+                "if (1'b0) begin"),
 }
 
 

@@ -30,7 +30,15 @@ module tb;
     int n_writes, n_reads, n_full, n_empty, n_both;
 
     always @(posedge clk) begin
-        if (!rst) begin
+        if (rst) begin
+            model.delete();            // reset empties the FIFO, so empty the model too
+        end else begin
+            // The flags must match the model on every clock edge.
+            if (in_ready !== (model.size() < DEPTH))
+                $fatal(1, "FLAG_READY: in_ready is %b with %0d words stored", in_ready, model.size());
+            if (out_valid !== (model.size() > 0))
+                $fatal(1, "FLAG_VALID: out_valid is %b with %0d words stored", out_valid, model.size());
+
             if (!in_ready)  n_full++;
             if (!out_valid) n_empty++;
             if (in_valid && in_ready && out_valid && out_ready) n_both++;
@@ -89,6 +97,13 @@ module tb;
         end
     endtask
 
+    // Reset for one cycle while traffic is running. The words inside are thrown away.
+    task automatic reset_mid_traffic();
+        rst = 1;
+        @(negedge clk);
+        rst = 0;
+    endtask
+
     // Stop writing and read everything out. Nothing may be left behind.
     task automatic drain();
         in_valid  = 0;
@@ -115,6 +130,7 @@ module tb;
 
         basic_test();
         random_traffic(CYCLES * 3 / 4, 70, 40);   // writes win, so the FIFO fills up
+        reset_mid_traffic();                       // while the FIFO still holds words
         random_traffic(CYCLES / 4,     40, 70);   // reads win, so it runs empty
         drain();
 
