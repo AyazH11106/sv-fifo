@@ -2,6 +2,8 @@
 
 An 8-entry, 8-bit synchronous FIFO, and a testbench that checks it automatically with random traffic.
 
+[![tests](https://github.com/AyazH11106/sv-fifo/actions/workflows/test.yml/badge.svg)](https://github.com/AyazH11106/sv-fifo/actions/workflows/test.yml)
+
 ## Files
 - `fifo.sv`: the FIFO. It uses a valid/ready handshake on both sides and a synchronous reset.
 - `tb.sv`: the testbench.
@@ -23,6 +25,17 @@ python3 regress.py --bug overflow  # just one bug
 ```
 
 A failed seed prints the command that replays it. Adding `+trace` saves a waveform to `wave.vcd`.
+
+## Results
+All 50 seeds pass, and each planted bug is caught on all 50 seeds. The full output is in [docs/results.txt](docs/results.txt), and GitHub reruns both tests on every push.
+
+**Working FIFO, seed 1.** `A1`, `B2` and `C3` go in, and the same three come out in order. Random traffic then starts, and `count` climbs to 8. At that point `in_ready` drops, so no more words are accepted.
+
+![Waveform of the working FIFO: three words in and out, then count climbs to 8 and in_ready drops](docs/waveform.png)
+
+**Overflow bug, seed 1.** The same traffic, but `in_ready` stays high when `count` is 8. Another word is accepted, `count` reaches 9, and the count assertion stops the run.
+
+![Waveform of the overflow bug: in_ready stays high and count reaches 9](docs/overflow.png)
 
 ## Planted bugs
 To test the testbench, `regress.py` breaks a copy of `fifo.sv` in three ways. Each bug ran with 50 seeds, and the table shows which check stopped each run first.

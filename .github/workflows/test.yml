@@ -1,0 +1,13 @@
+name: tests
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  regress:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y verilator g++ make
+      - run: verilator --version
+      - run: python3 regress.py
+      - run: python3 regress.py --bug all
